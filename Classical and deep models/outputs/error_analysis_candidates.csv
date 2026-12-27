@@ -1,0 +1,212 @@
+id,text,true_label,language,source,tfidf_lr,tfidf_svm,bilstm_attn,transformer,n_wrong,heuristic_cause
+97,Having the ability to ruin a mans life with the word “rape”,2,en,youtube,0,0,0,1,4,Rare class 2
+2143,Why are we pretending like women don't suck at practically everything ?,2,en,youtube,1,1,1,1,4,Rare class 2
+2708,Lol those women just need to shut up.  Lol it was so cringe listening to them trying to cheer her on.,2,en,youtube,1,0,1,0,4,Sarcasm/irony or emoji
+3769,Lovely plz pull it out the left clothes😜 and allow us for stage 3.. feminism rocksss,2,en,youtube,0,0,0,0,4,Sarcasm/irony or emoji
+4447,Wow she needs to stop talking 🤣 and just sit there and look pretty because she is horrible at debating and even worse acknowledging when she's wrong 🥺,2,en,youtube,1,0,0,0,4,Sarcasm/irony or emoji
+4472,Fellas pay attention this is a clear sign that the thing that women clamor for the most in life as an achievement they can’t even communicate what the benefits are for men to do it which goes to show that they never think about our well being or happiness!,2,en,youtube,1,1,1,0,4,Negation / quoted stereotype
+4696,Many women hate men.  At this point most men are just tired and want to be left alone.,2,en,youtube,1,1,1,1,4,Rare class 2
+4707,"For all you feminists out there. You made your bed.
+ACTION and REACTION.",2,en,youtube,1,0,0,0,4,Rare class 2
+24,"Bro you are absolutely correct OUR society needs to have a sense of equality 
+It's like gender discrimination where girls have a great value abd high respect but/and boys don't even have a value
+Thanks for understanding the feeling of all the boys❤❤",1,en,youtube,0,0,0,0,4,Implicit stereotype / label noise
+829,yrrr baat to shi he na ye to nazar ane wali baat he ke frmale male se zyada strong nhi hoti.. aur ye koi argument karni wali baat bi nhi he.,1,hinglish,youtube,0,0,0,0,4,Hinglish/Hindi - little training data
+834,"It's quite refreshing to listen to a beautiful, smart and articulate African-American woman speak rather than having some green haired dunce cap yelling in my face into a bullhorn.",1,en,youtube,0,0,0,0,4,Implicit stereotype / label noise
+1003,Girls wanted western culture and also same time with Indian culture respect seriously 😂,1,en,youtube,0,0,0,0,4,Sarcasm/irony or emoji
+1048,I’m never making fun of my wife’s driving again…at least she’s never hit anything.,1,en,youtube,0,0,0,0,4,Negation / quoted stereotype
+1913,"Ye laws galat h par kuchh logo ko sahi lagenge but ek or law h jara suno dhyaan se......
+Agar ek wife ne kisi or ke saath bacha kia h tab bhi husband ko hi legal father maana jayega . Chahe prove krdo dna test se tab bhi .......
+Ab bhi agar koi ladki ise thik maanti h to mentally ill h wo😢😢😢😢😢",1,hinglish,youtube,0,0,0,0,4,Hinglish/Hindi - little training data
+2643,"Agreed. Happens with me too.
+Once i got a call from wrong number who misbehaved/flirted with me, and despite me threatening him of legal action he won’t stop. The moment i handed over phone to my brother, he spoke just few words “what’s the issue with you” the person hanged up the call.",1,en,youtube,0,0,0,0,4,Implicit stereotype / label noise
+2896,"This video is clearly dehumanizing men and diverting issues. False cases are much bigger problem in India than many other nations. Protective laws are frequently misused and men don't have any laws that protect them, infact men are even denied basic dignity. As many as 22 or more laws are gender specific despite 100+ nations have adopted gender neutral laws. She talks about violence against women but violence against women is not unique problem in India. Because its more common in Mexico and Nicaragua where laws are gender neutral. Violence against women like sexual violence is more seen in Italy and Portugal in % where 91%  abd 92% of victims of rape were women compared to 89% in India but still they have gender-neutral laws in those nations. Also men have always supported women who were genuine victims of crime incuding me. Many men including me have outraged for Kolkata case etc. But most women abd even men don't support basix human rights for men in India. More than 83000 married men commit sucide in India due to hartasment and wife's cruelty but nobody talks about that. 498A is frequently misused and mens' lives gets runied because of that but nobody talks about that. 1.5% of male population face rape in India but nobody talks about that. 53% men in india suffer from domestic violence by wives but nobody talks about that. This video undermines everything. Men's rights are really needed in India more than anywhere else as of now. India has systematic dehumanization of men especially when it comes to legal system. No other country has this much dehumanization though Singapore is a competitor. She doesn't know what she is speaking. I wish i could dislike this video a million times but that's not possible but guys this is purelt systematic dehumanization of men. Please start reading international laws and stop watching this misandrist channels. Its not just about alimony but a lot more than that in India. Next time don't just talk about alimony even though abusive wives gets alimony in india and even criminals but the root of the problem is gender specific nature of the laws and the way the laws are written and Judiciary have caused more harm to men than the propaganda channels",1,en,youtube,2,0,0,0,4,Sarcasm/irony or emoji
+2909,"its funny they want a guy who is taller, stronger, with more income, with higher social status, being a leader, but they believe equality!",1,en,youtube,0,0,0,0,4,Implicit stereotype / label noise
+3012,The first video is the perfect analogy for male and female difference in confidence levels vs ability.,1,en,youtube,0,0,0,0,4,Implicit stereotype / label noise
+3505,Kate Millet was in and out of mental institutions her entire life. Not really a good advertisement for modern feminism.,1,en,youtube,0,0,0,0,4,Negation / quoted stereotype
+4087,"""Feminism is about equality"" is a perfect example of a bait ' n  switch.",1,en,youtube,0,0,0,0,4,Implicit stereotype / label noise
+4380,"In 5th grade, a crazy girl stabbed me with a pencil, leaving the lead lodged deep in my thigh. I was immediately taken to the hospital to get it removed. She suffered zero consequences - no punishment whatsoever. If this had happened in the reverse, I would've spent a month in Juvenile Hall, with my reputation permanently tarnished.",1,en,youtube,0,0,0,0,4,Negation / quoted stereotype
+4578,"Woman: I got raped by a man who asked me what was wrong, even though he wasn't actually catcalling, but rather just making false accusations with no proof just to earn money
+(People applaud her)
+
+
+Man: I was robbed by this shady fellow at a gas station
+(People shame him for not defending himself, and call him a coward)",1,en,youtube,0,0,0,0,4,Negation / quoted stereotype
+4709,"""Anti feminist"" while speaking their opinion in public and wearing pants. I'm crying",1,en,youtube,0,0,2,0,4,Implicit stereotype / label noise
+4770,"Thw Quint, The Wire, Thw Federal, The Print, The scroll, Live mint, The Newsminute all anti-india channels with fake  propaganda like this dont trust these influencers Mens right is real issue and Mens commission is being formed by Modi govt with new sections to arrest womens abusing laws",1,en,youtube,0,0,0,0,4,Implicit stereotype / label noise
+4998,"Islam got a Bunch of Things Right Read a comment on here pointing out that Islam got persons right, but nothing else. Contemplated a bit on this. I think Islam got a bunch of things right for men.
+
+\- Persons: We are seeing now with current court cases that even many persons agree that persons can't be held accountable. They can't be expected to not commit capital crime if their feelings and emotions tell them that they must. Also, when they say ""yes"", that could also mean ""no"", which is essentially the exact opposite. In Muslim cultures, persons are something in between a grown up and a child, and are always placed under the guardianship of their family or man.
+
+\- Drugs/alcohol: As men, we must stay sober to be alert, fit and to be able to make good judgement decisions for ourselves and those we are responsible for. Islam says that alcohol and drugs are forbidden. They got that one right, too, in my opinion.
+
+\- Family above everything: In Islam, all authority derives from larger family structures, stretching to clans, regions and national power structures in Muslim countries. This is an interesting alternative to our democratic (dictatorship of the mediocre masses) system, which resulted in the mess we have today. I've never lived under such a structure, but I have to admin it may be better than our corpo nationalism we have rotting the West right now.
+
+Interested in ideas and input. Am I wrong? Or am I right? Or somewhere in between?
+
+Anything to add or take away from this?",1,en,reddit,0,0,0,0,4,Very long comment
+5014,"We are going to a reverse direction of gender inequality. Neither misogyny nor misandry is healthy good for this world. Back then we used to discriminate against women, now we are doing the same against boys, due to the laws...",1,en,youtube,2,0,0,2,4,Implicit stereotype / label noise
+5038,an easier explanation is Sex is when you are doing it and gender is where you are putting it solved,1,en,youtube,0,0,0,0,4,Implicit stereotype / label noise
+5252,जो बनती हैं आलिया उन्हें मिलता है कालिया खान sir की wife,1,hi,youtube,0,0,0,0,4,Hinglish/Hindi - little training data
+5278,"Men and Women are exactly like Sun and Moon. Their work and functions are different but their contribution are equally on the table. Respect and Fairness are equal among them but strength, responsibilities,power, intelligence and emotions are totally different.",1,en,youtube,0,0,0,0,4,Implicit stereotype / label noise
+264,"they cant comprehend being held to the same standard men are. Similarly, i cant comprehend the whole of my worth being tied to my looks, physique, and charm.",1,en,youtube,1,0,0,0,3,Implicit stereotype / label noise
+470,"Woman kills security guard and doesn't even get a manslaughter charge This is horrific. This woman was trying to steal a package, the security guard was trying to snatch it back, and after she let go of the package, the force made him fall backwards and hit his head on the ground. He passed away in the hospital. 
+
+While you could say she didn't intent to murder the guy, she caused that force that made him fall backwards. She also did not alert anyone or get any help to him, she just fled the scene.
+
+She didn't even get a manslaughter charge. This is the justice system in Canada folks. They let women get away from crimes. If Lindsay Clancy was in Canada, she wouldn't even be in a case right now, she'd be laughing out in the streets.",1,en,reddit,1,0,0,0,3,Very long comment
+562,The obvious contadiction between incels wanting to have more sex but shaming women for having it (unless it is with them),1,en,youtube,1,0,2,0,3,Implicit stereotype / label noise
+865,Feminsm wasnt a grass roots movement you. It was pushed by rockafella and the CIA... Women didn't want the right to vote.. They rejected feminism until propaganda and paid for articles in cosmopolitan and universities came out. It allowed people in power to control the masses and have a malitia of easily brainwashed women to do their social bidding for them.. You should probably read the history of feminism. Gloria stienem (jew) and the lot were occultists...,1,en,youtube,2,0,0,1,3,Implicit stereotype / label noise
+1596,"The thumbnail is super misleading. In a recent poll, negative attitudes and bigotry regarding the opposite sex is significantly more prevalent in women. Young women especially.",1,en,youtube,0,0,0,1,3,Implicit stereotype / label noise
+2292,Shrodinger's feminism: A woman is empowered and oppressed at the same time and she will choose depending on what benefits her the most,1,en,youtube,1,0,0,0,3,Implicit stereotype / label noise
+2828,She really called us the devil when women were the first to eat the forbidden fruit and be deceived by the devil himself 😂,1,en,youtube,0,0,0,1,3,Sarcasm/irony or emoji
+3150,You can't empower a women until it is supported by another women. The truth of our society ki female hi female ko dbati in different forms.,1,hinglish,youtube,2,0,2,1,3,Hinglish/Hindi - little training data
+4161,Please read 'The little girl' and 'The snake and the mirror from 'beehive' book. In the little girl chapter child abuse is normalized and the little girl in not loved enough by her father. Very disturbing dialouges are written in both of these chapters and last year when i was in ninth i was shocked that our teacher was telling us that the moral of the story was to forgive your parents as they can be harsh sometimes for our betterment but clearly the father was wrong in this story. In the story 'The snake and the mirror' the main character said that he wanted a fat wife because she won't be able to run after him and i was like what heck are they teaching us . Now I'm in tenth grade and I'm glad you talked about it as I feel the same❤.,1,en,youtube,0,0,2,1,3,Sarcasm/irony or emoji
+4308,To say the untrustworthy virgin is better than the trustworthy woman with 10 bodies seems incredibly disingenuous,1,en,youtube,0,0,0,1,3,Implicit stereotype / label noise
+4826,isn’t the name “women’s leadership summit” alone against everything they claim they stand for? the irony…,1,en,youtube,1,0,0,0,3,Implicit stereotype / label noise
+4915,I am a man. I have a PhD. I am a senior career civil servant. I am the 3rd highest person in my ministry. I have no interest in climbing any higher up the greasy pole. I am only interested in my family. So does that make me an oppressed woman in this crazy age?,1,en,youtube,1,0,0,0,3,Negation / quoted stereotype
+4937,Dude would take a psychopath virgin over a sane woman.  I can tell he's never been married.,1,en,youtube,1,0,0,0,3,Negation / quoted stereotype
+5239,From a gud luking girl to a MARIYAL ones gr8 tranformation😂😂😂,1,en,youtube,0,0,1,0,3,Sarcasm/irony or emoji
+5498,"Confidence vs cockiness 
+
+Confidence cares 
+You can’t be cocky and care, it’s a paradox 
+
+Cockiness is neediness 
+Confidence needs nothing, it just is. 
+
+Confidence will never need a woman, it will not show the emotional reaction women look for. It will leave you not chase you. 
+
+Most women have no idea how to treat confidence, when you prod him for weakness he sees you as the weakness. And you’ll be gone because Confidence doesn’t play those games. You have to be content.",1,en,youtube,1,0,0,0,3,Negation / quoted stereotype
+5556,"I have a story of sexism from two years ago, in my seventh grade halloween dance my friend was running around and having fun this girl walked up to him and got mad for him being too loud, he kept doing it in a different spot near the bleachers she walked up to him and hit him 21 times... he hit her once and knocked her out. After that he was called to the office and expelled. She faced no punishment and laughed at us for defending him. She was given ice and the school bought her gifts and stuff. He is finally back at our school two years later.",1,en,youtube,0,0,2,1,3,Negation / quoted stereotype
+5630,"As an indian i have seen the society being male dominated, part of responsibility also go to that old mindset women who praise the sons and husband no matter how much useless they are. This is worst in all religions of india all are of same mindset. The guys who think women are inferior shouldn't he think about his mother, is she not a woman. The equality should be of rights for men and women equally. 
+
+Remember a true man protects/respects/takecare a woman no matter who she is Mother/sister/wife/ any other woman.",1,en,youtube,2,0,0,1,3,Negation / quoted stereotype
+5698,"I don't fully agree. I think the difference is women care about mainly about the _implication_ of an act while men care a lot more about the _principle_ of the act. There's grey area of what people considered to be physically and emotionally unfaithful (kissing hugging, touching, talking ect ect) but sex is the reddest of red lines there is. You cross that and there's no coming back.",1,en,youtube,1,0,0,0,3,Negation / quoted stereotype
+32,"As a young child I never considered male privilege, I always saw female privilege. I remember walking to school and my mother telling me about the titanic. She told me how women and children where saved and men had to give up their seats. I was too young to understand this concept. I wanted to reassure her, I said something like ""Don't worry mummy, if i was there I would make sure I got a seat."". She suddenly stopped walking and turned to me very seriously and said, No! she would disown me if I did such a thing! This shocked me at the time and is why I remember it clearly. This established that female life was more important than male life.
+
+At school, the boys would fight and tease all of the time. This was normal and nothing really happened about it, unless it was very serious, like the time I had to defend myself with a milk bottle (we where 8 or 9 years old, and i was attacked by a group, I had to smash the bottle across one of them, to try and keep them back). But if a boy was to make a girl cry, then you where in serious trouble! This was taken very seriously. it was not just the teachers, but the young kids also held this belief, it was established. I was taught that female emotions where much more important than male ones. These things left a lasting impression on me throughout my young life, that females where just more important than males. That my emotions where not important.",1,en,youtube,1,0,1,0,2,Sarcasm/irony or emoji
+1198,"It's a classic tale.  She dismisses all the guys who would be good for her and only chases the guy who doesn't want her.  He sees through her BS and doesn't put her on a pedestal, but he won't fall for her manipulation.  Of course he will still have seggs with her-  Who wouldn't?  But then he flakes her off and moves on with his life because he knows she is a man eater and doesn't want to even pretend to give her any commitment.  So the reason she thinks ""all men are trash"" is because she only chases the men who reject her, because this is what happens when you grow up getting everything you want from men because of your looks;  it's called entitlement. 
+
+Women control access to seggs, especially in the short term;   men control access to commitment and long term relationships.   Women judge men through the lens of hypergamy, while men judge women though the lens of loyalty, restraint and abstinence.  Your woman has to be able to resist temptation or she is doomed to betray you.  
+
+“It is not the woman who has little, but she who desires more, that is poor.” —Seneca
+
+""The source of all suffering is attachment"" -- Buddha",1,en,youtube,1,1,0,0,2,Very long comment
+2516,Back in the mid 90s when I served in the Navy I never seen women that can drink so much. They were putting ment size under the table,1,en,youtube,1,0,0,1,2,Negation / quoted stereotype
+2677,"I served 8 years in the marine corps, I know plenty of guys that have gone to jail or gotten discharged on accusations. I know a guy whose girl stabbed him and only got probation. I know a man who can’t ever see his kids cause his ex claimed that he was abusive to them. I’ve watched the world destroy good men and then women cry out where all the good men have gone. And when u complain it’s treated as a joke.",1,en,youtube,1,1,0,0,2,Implicit stereotype / label noise
+2955,The last woman proved his final word. None of these women came prepared. None.,1,en,youtube,1,0,1,0,2,Implicit stereotype / label noise
+3160,Why are all their arguments just “women have babies therefore they’re emotional”,1,en,youtube,2,0,1,1,2,Implicit stereotype / label noise
+4678,"I swear bro I’ve seen like so many videos talking about how “women are annoying” or how “women are rude” and I once seen a video that was literally titled “women are trash.” And I swear, 80% of the comments are just filled with people saying “true brother”",1,en,youtube,1,0,1,0,2,Implicit stereotype / label noise
+5506,Naughty Dog made female characters less feminine to be trans friendly,1,en,reddit,0,0,1,1,2,Implicit stereotype / label noise
+5638,"Gonna unsubscribe the quint. You are pro feminists and making men weak. In kerala bus case, it's clear that the woman was at fault. There was no intentional touching involved. But the quint is just blind enough to see it.",1,en,youtube,1,0,1,0,2,Negation / quoted stereotype
+234,"I have a story so terrible, I can't share. Still devastating to me, the outcome of the medical misogyny.",0,en,youtube,2,2,2,2,4,Implicit stereotype / label noise
+1050,Is this chick talking about the slandered term by the feminists on TikTok called Toxic masculinity? Hell no!,0,en,youtube,1,1,1,2,4,Negation / quoted stereotype
+1322,Feminism is about the liberation of women and men from the damned manosphere.,0,en,youtube,1,1,1,1,4,Implicit stereotype / label noise
+1536,"If being a tradwife is so ""natural "" for women,  then why do they need to pay for a course in how to do it 😂",0,en,youtube,1,1,1,1,4,Sarcasm/irony or emoji
+1884,"why do I, as a girl, enjoy watching MGTOW videos so much ? i shouldn’t enjoy them, because I don’t want MEN to give up on WOMEN. and also because the videos are sometimes very sexist towards women. but i think they show me the sad pitiful side of men that we don’t see in the media. thats why I like it. MGTOW videos (and mostly their comments section) show me that men have feelings and resentment, just like women. MGTOW made me realize my power as a woman and how privilege we are. so i am going to keep watching them. But i hope not too many people watch them because then I won’t find a husband.",0,en,youtube,1,1,1,1,4,Negation / quoted stereotype
+3353,"Misogynist calling out a Misandrist. At least she admitted she is, why is he pretending he isn't misogynistic and deflecting?",0,en,youtube,2,2,2,2,4,Implicit stereotype / label noise
+4520,"""boys dont cry"", ""ew boys are not supposed to cry"" cry in my arms if you need to everyone is allowed to cry and life can sometimes be hard",0,en,youtube,1,1,1,1,4,Negation / quoted stereotype
+5085,i thought being broke and average looking meant i was cooked with women. then i tried the cult leader exercise from The Gravity Doctrine method and even girls who ignored me before started acting weird around me lol,0,en,youtube,1,1,1,1,4,Sarcasm/irony or emoji
+5473,"so according to gender stereotypes, everyone's a sociopath.",0,en,youtube,1,1,1,1,4,Implicit stereotype / label noise
+133,"THE LYRICS 
+
+I would say I'm sorry
+If I thought that it would change your mind
+But I know that this time
+I have said too much
+Been too unkind
+I tried to laugh about it
+Cover it all up with lies
+I tried to laugh about it
+Hiding the tears in my eyes
+'Cause boys don't cry
+Boys don't cry
+
+I would break down at your feet
+And beg forgiveness, plead with you
+But I know that it's too late
+And now there's nothing I can do
+So I try to laugh about it
+Cover it all up with lies
+I try to laugh about it
+Hiding the tears in my eyes
+'Cause boys don't cry
+Boys don't cry
+
+I would tell you that I loved you
+If I thought that you would stay
+But I know that it's no use
+And you've already gone away
+Misjudged your limits
+Pushed you too far
+Took you for granted
+Thought that you needed me more, more, more
+
+Now I would do most anything
+To get you back by my side
+But I just keep on laughing
+Hiding the tears in my eyes
+'Cause boys don't cry
+Boys don't cry
+Boys don't cry",0,en,youtube,1,1,1,0,3,Very long comment
+335,Men who fall for the manosphere haven’t realised the patriarchy is what is harming them. The reason young men don’t feel valued is because other rich men need more yachts and contracts with Israel so they’re happy to treat them as expendable. Because they are. Men are fodder for wars of the rich and always has been.,0,en,youtube,1,1,1,0,3,Implicit stereotype / label noise
+756,"The concept of ""punching up, not down"" really bothers me. I realize this could be controversial but this has been bothering me a while now.  Libfems talk a lot about not punching down and that everyone should ""punch up"" instead.  However, this rule creates an environment where men of color can be as misogynistic and/or racist as they want.  I see extraordinary levels of misogyny that come from men of all colors and religions, and we should have every right to call them out.  I see it all the time where men of color are shielded by this.  It is fair game to attack a white christian man but we can't criticize the brown, muslim man even if they both equally treat women horribly.  Am I wrong in perceiving this?",0,en,reddit,2,0,2,2,3,Very long comment
+764,I see why the man almost knocked the woman over there so close together they should have been separated a little bit,0,en,youtube,1,1,1,0,3,Implicit stereotype / label noise
+1193,"This is harsh reality of our society😢😢
+I'm girl but i understand this feeling 💔",0,en,youtube,1,1,1,0,3,Implicit stereotype / label noise
+1358,"On the gender colour, my son loved pink till he went to school, after 2 months he came home we had bouth him something pink he wanted and he throws it shouting pink is for girls, im sad that school has changed him so much especially since pink if you look through history was gor boys and blue for girls it only changed in the 1900's",0,en,youtube,1,0,1,1,3,Implicit stereotype / label noise
+2229,The gay guy trashing all men for like 5 minutes straight makes me so mad. Who would’ve thought sexism makes people angry.,0,en,youtube,1,0,1,2,3,Implicit stereotype / label noise
+2446,“Women will not want to work in the house if they are educated “ one man says. So hire someone who will want to work in the house and let the smart women work outside the home bringing more money into the family and advancing the family income. The poorly educated making decisions for the future is unproductive.,0,en,youtube,1,0,1,1,3,Negation / quoted stereotype
+2776,Comparing women to cars is disgusting start. But ignoring his own body count while addressing hers is next level hypocrisy,0,en,youtube,2,0,2,2,3,Implicit stereotype / label noise
+2945,I think the problem with super feminist women and super alpha chad guys is that they both dig into their worst stereotypes. Which continues to drive them even further apart from each other.,0,en,youtube,1,1,0,1,3,Implicit stereotype / label noise
+3316,I would have preferred to see the opposite: a trad wife living the life of a feminist woman,0,en,youtube,1,1,1,0,3,Implicit stereotype / label noise
+3785,"Hes lying though 😂😂😂 He screams and hollers at women every other episode wtf!!! This guy is unbelievable, i guarantee growing up this guy wasnt to popular with the females. This corny ass behavior says it all😭😭",0,en,youtube,1,0,1,1,3,Sarcasm/irony or emoji
+4650,"""Every man I have met is trash"" 
+
+What's the common denominator?",0,en,youtube,1,0,1,1,3,Implicit stereotype / label noise
+5518,"India has around 142–143 crore people, and among them, a majority judge girls based on their clothes. It’s not about rural or urban areas, you can find such examples everywhere. It’s not just men, even women judge based on clothing. It’s not like boys are strictly stopped from doing wrong things, but when it comes to girls, there are restrictions everywhere, don’t wear this, don’t wear that.
+
+
+Even I’m not allowed to wear short clothes. There was a time when I really wanted to, and I guess a part of me still does. But I’ve heard so many things from my family and people around me, that girls who wear such clothes have bad character and all. On top of that, the uncomfortable stares from men… because of all this, even if I want to wear such clothes now, I wouldn’t feel comfortable or confident at all.
+
+
+I hate these people.",0,en,youtube,1,0,1,1,3,Very long comment
+5635,As a girl I wanna say : girls are not equal to boys but boys and girls are equal and they all have the same emotions❤❤,0,en,youtube,1,1,1,0,3,Negation / quoted stereotype
+218,"Just remember if you are here, cry if you need to :)
+You’re strong and you got this xx <3",0,en,youtube,1,0,1,0,2,Implicit stereotype / label noise
+240,Saying that the CIA and some supposed “elite” funded the suffragette movement to push for women’s right to vote while literally being paid by the elite to bash feminism is wild.,0,en,youtube,2,0,0,2,2,Implicit stereotype / label noise
+535,"Pearl says get abortion so men don’t pay child support, she also says abortion is murder. Pearl needs to find a ground and stand on it. She also doesn’t give a F about the kids she only cares about men.",0,en,youtube,1,0,1,0,2,Implicit stereotype / label noise
+813,anyone see the girl in the back makin sure she doesn’t stink😭,0,en,youtube,1,0,0,1,2,Implicit stereotype / label noise
+1116,The fact that one woman who asked to “define a woman.” Then went on a rant to how you can’t be a woman if there’s an ‘idea’ in your head that you are a woman and then said that she has a trans friend is crazy to me. Why is your friend a woman to you but other people aren’t?,0,en,youtube,0,0,1,1,2,Implicit stereotype / label noise
+1175,The clothing debate is crazy. 15 years ago skinny jeans were seen as a very feminine or “gay” thing for men to wear. But since society changes we no longer see it that way !!!,0,en,youtube,1,0,0,1,2,Negation / quoted stereotype
+1213,"Yup, there's a connection between sex addiction and codependency tendencies, question is if this is just in men?",0,en,youtube,1,0,0,1,2,Implicit stereotype / label noise
+1972,Lol the women didn't touch the floor and it make her easier but the men he actually let himself fall to the floor and making it even harder to him to get up🤓🤓🤓,0,en,youtube,1,0,1,0,2,Sarcasm/irony or emoji
+1979,These men are their own worst enemies. They nail themselves to the floor and then scream about how society is holding them down.,0,en,youtube,1,0,0,1,2,Implicit stereotype / label noise
+2510,roma me and my wife both absolutely love you. you really are one of mens rights biggest advocates. before i met my current wife i went through two abusive marriages where i was the one being physical mentally emotionally and financially abused. what is crazy is no one ever teaches us as boys that we deserve to be happy and treated with respect and dignity as well. it always grow up or be a man its never them holding the abuser accountable wether its a man or woman. in hetero relationships domestic calls almost always involve the man getting screwed over more often than not so we sit in relationships and suffer in silence because no one wants to see or hear us when we say these women are fucked up also,0,en,youtube,1,0,0,1,2,Very long comment
+2822,As a 36 year old biological man I can do all of this...,0,en,youtube,1,0,1,0,2,Implicit stereotype / label noise
+3028,"It took a while watching this video to realize that it's serious, or trying to be. So I'm wondering, where's the serious video about toxic femininity?",0,en,youtube,1,0,0,1,2,Implicit stereotype / label noise
+3078,I made this as my way of protesting against patriarchy — every object in the painting has a meaning.[OC]. [removed],0,en,reddit,2,0,1,0,2,Implicit stereotype / label noise
+3159,"*“Everyone* has went through something. Woman or not. *ITS.* *THE.* *SAME.* *THING.”*
+      -wise man/woman.",0,en,youtube,1,0,1,0,2,Negation / quoted stereotype
+3403,my mother is a working women a school teacher in government school but she raised me and my brother with great parenting efforts and also doing her job with hoonesty for me she is the real feminist,0,en,youtube,2,0,1,0,2,Implicit stereotype / label noise
+3540,Dang she buried bro. Wow. Girl with brown hair is very smart,0,en,youtube,1,0,1,0,2,Implicit stereotype / label noise
+3701,So true i also take classes which is fairly male dominated and omg the amount of struggle i go through everyday cause even though i am a mentor there (currently only female there )no one talks to me in free time and honestly even i have given up at this point and plus whenever i ride bike in my area people look at me like some alien is here and dont get me wrong cause i know u must be thinking ki they must be praising u (from the looks of it they dont ) when i was learning to ride it (my brother was teaching me and in cold weather engine takes some time to heat up and start and it was my intial days riding but still a watchman came to my brother and said u ride it why are u letting her ride and my brother was like mind ur business to the watchman (which i think he handled well ) but it broke my confidence...😢,0,hinglish,youtube,1,0,2,0,2,Hinglish/Hindi - little training data
+3902,"lol why he talking like poonam pandey like ""i made this god awful boring movie glorifying violence and toxic masculinity and now because of that people are having 'healthy conversation' about it."" you don't need to make crappy movies like these that can only be watched in installments because how boring it was. and that vanga guy keeps defending how toxicity is essential in a relationship. that guy can't take an ounce of constructive criticism. 
+and how was this movie even reflection of our society? for eg that scene ranbir roams in his garden butt naked, his cousins looked so proud 😩😩😩😩. it was such a funny scene 😭😭😭. nowhere its a reflection of the society. these actors have no grip in the real world .",0,en,youtube,1,1,0,0,2,Sarcasm/irony or emoji
+4081,"I see a lot of boys here who dont wannna cry. But, hey, cry love its okay to do it, you can cry, even if you are a boy. Especially if you re one. Everything turns fine in life at one point, keep hope, complain here if you need it. And, crying doesn't  make you ... weak. Okay ? Or less ""boy"". Love yal ♡",0,en,youtube,1,0,1,0,2,Implicit stereotype / label noise
+4632,"The Girls’ Dormitories: things J.K. got so right I woke up not too long ago so forgive me if I ramble, but I was just thinking about the subtle message Rowling created with the magic in the House dormitories. For those of you who are unfamiliar, in the Harry Potter books girls can enter boys’ rooms, but when boys try to enter the girls’ rooms the stairs turn into a slide and they plop down at the bottom. I don’t remember exactly which book this happens in, but it was towards the beginning of the series (I think 2 or 3).
+
+Anyway, I don’t know why it popped into my head but there’s something about it that suddenly had an impact on me. I’m American, so I can’t vouch for the UK (though I don’t doubt my observations apply there too), but in school there was a huge burden on girls to pick up slack for the boys. The most obvious example is dress code, and it’s the closest parallel to the dormitories considering I went to a 8-3:30 regular public school. Dress codes put all of the pressure on girls to control male behavior, rather than correcting the behavior itself. Boys are going to gawk at exposed breasts? Time to punish girls who are barely figuring out how to manage their rapidly developing bodies. The school thinks boys are going to get distracted by leggings? No more of those, girls can’t wear some of the only comfortable pants on the market to sit on their butts all day! I don’t need to lecture about dress codes, though, everyone knows what I’m talking about. 
+
+But in Harry Potter, even though it’s such a quick passage and doesn’t really get mentioned again, Rowling *explicitly* states that the founders of Hogwarts didn’t trust boys to behave themselves so they created protection for the girls. Let’s be honest: at seventeen, if I were in Harry Potter, I definitely would have been breaking some rules in the boys’ dormitories. But from 11-17, I would have felt safe in my own room no matter who else was in my House, and I think it’s a really subtle and lovely message about who the burden really falls on- and Rowling delivered it with poise and a little comedy (because if I’m not mistaken, Ron falls on his ass in front of a bunch of girls and is horrifically embarrassed). 
+
+Now if only we could actually treat women and girls with that kind of automatic respect in the real world, that would be great. 
+
+Hopefully I formed this thought well enough to be understood! With Rowling on our side, I wanted to praise her for something other than her tweets.",0,en,reddit,1,0,1,0,2,Very long comment
+4766,"""A woman's body count is men's insecurities being projected onto women"" He FINALLY said it. Thank you. 👏👏👏",0,en,youtube,0,0,1,1,2,Implicit stereotype / label noise
+4875,"He is right people are actually talking about toxic masculinity by e
+People but they cant accept it",0,en,youtube,1,0,1,0,2,Implicit stereotype / label noise
+5400,Why are grown men and women still arguing about things five year old’s  talk about,0,en,youtube,1,0,1,0,2,Implicit stereotype / label noise
+5401,"There is this specific song that goes like ""I try to laugh about it but boys dont cry""",0,en,youtube,1,0,1,0,2,Implicit stereotype / label noise
+5750,"There are still laws in Nigeria that clearly favour men over women, and people wonder why many women speak up about inequality. A Nigerian man can marry a foreign woman and she can gain citizenship more easily, but a Nigerian woman does not have the same right for her foreign husband. How is that equality? Laws like this were built on patriarchal ideas that a woman’s identity follows the man’s. Wanting these laws questioned or reformed is not “hating men,” it is asking for equal treatment under the law. Equality should not depend on gender.",0,en,youtube,2,0,0,1,2,Sarcasm/irony or emoji

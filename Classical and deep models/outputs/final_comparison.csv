@@ -1,0 +1,9 @@
+test_set,model,n,accuracy,macro_precision,macro_recall,macro_f1
+gold,TF-IDF + LR,299,0.656,0.401,0.41,0.399
+gold,TF-IDF + SVM,299,0.739,0.394,0.37,0.367
+gold,FastText + Bi-LSTM (attn),299,0.682,0.384,0.381,0.382
+gold,MuRIL (transformer),299,0.729,0.434,0.413,0.422
+silver,TF-IDF + LR,930,0.697,0.479,0.513,0.489
+silver,TF-IDF + SVM,930,0.746,0.441,0.4,0.401
+silver,FastText + Bi-LSTM (attn),930,0.711,0.483,0.498,0.485
+silver,MuRIL (transformer),930,0.744,0.523,0.506,0.511

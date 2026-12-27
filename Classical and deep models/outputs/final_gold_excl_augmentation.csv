@@ -1,0 +1,5 @@
+model,n,accuracy,macro_f1
+TF-IDF + LR,258,0.601,0.381
+TF-IDF + SVM,258,0.698,0.357
+FastText + Bi-LSTM (attn),258,0.632,0.368
+MuRIL (transformer),258,0.686,0.41

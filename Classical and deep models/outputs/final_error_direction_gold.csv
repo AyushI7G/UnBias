@@ -1,0 +1,5 @@
+model,missed_stereotype_as_neutral,neutral_flagged_stereotype,neutral_flagged_explicit,class2_caught,class2_flagged_at_least_stereotype,total_pred_flagged,flagged_but_neutral
+TF-IDF + LR,26,55,8,0,6,108,63
+TF-IDF + SVM,53,15,2,0,3,32,17
+FastText + Bi-LSTM (attn),38,39,5,0,4,75,44
+MuRIL (transformer),37,24,9,0,3,64,33

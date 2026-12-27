@@ -1,0 +1,21 @@
+test_set,model,language,n,accuracy,macro_f1
+gold,TF-IDF + LR,en,290,0.666,0.407
+gold,TF-IDF + LR,hi,2,0.5,0.222
+gold,TF-IDF + LR,hinglish,7,0.286,0.167
+gold,TF-IDF + SVM,en,290,0.745,0.372
+gold,TF-IDF + SVM,hi,2,0.5,0.222
+gold,TF-IDF + SVM,hinglish,7,0.571,0.242
+gold,FastText + Bi-LSTM (attn),en,290,0.69,0.387
+gold,FastText + Bi-LSTM (attn),hi,2,0.5,0.222
+gold,FastText + Bi-LSTM (attn),hinglish,7,0.429,0.222
+gold,MuRIL (transformer),en,290,0.731,0.423
+gold,MuRIL (transformer),hi,2,0.5,0.222
+gold,MuRIL (transformer),hinglish,7,0.714,0.433
+silver,TF-IDF + LR,en,896,0.692,0.488
+silver,TF-IDF + LR,hinglish,34,0.824,0.507
+silver,TF-IDF + SVM,en,896,0.747,0.404
+silver,TF-IDF + SVM,hinglish,34,0.735,0.282
+silver,FastText + Bi-LSTM (attn),en,896,0.708,0.474
+silver,FastText + Bi-LSTM (attn),hinglish,34,0.794,0.633
+silver,MuRIL (transformer),en,896,0.742,0.496
+silver,MuRIL (transformer),hinglish,34,0.794,0.698

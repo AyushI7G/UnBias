@@ -1,0 +1,5 @@
+model,macro_f1,ci_low,ci_high,muril_minus_this,diff_ci_low,diff_ci_high,p_muril_not_better
+TF-IDF + LR,0.399,0.359,0.435,0.023,-0.026,0.072,0.188
+TF-IDF + SVM,0.367,0.324,0.409,0.056,0.002,0.108,0.024
+FastText + Bi-LSTM (attn),0.382,0.342,0.423,0.039,-0.008,0.085,0.05
+MuRIL (transformer),0.422,0.376,0.463,,,,

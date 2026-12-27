@@ -1,0 +1,13 @@
+model=google/muril-base-cased
+max_len=256
+batch=16
+lr=2e-05
+weight_decay=0.01
+warmup=0.1
+max_epochs=6
+patience=2
+loss=weighted CE (sqrt inverse-frequency weights)
+optimizer=AdamW linear schedule fp16 autocast
+seed=42
+best_epoch=4
+best_val_macro_f1=0.5533
