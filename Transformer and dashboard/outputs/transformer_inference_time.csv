@@ -1,0 +1,7 @@
+setting,ms_per_comment
+GPU batch32 forward only (no tokenisation),2.868
+GPU batch32 end-to-end (with tokenisation),2.86
+GPU single comment (batch 1) forward only,11.683
+CPU batch32 forward only (no tokenisation),370.294
+CPU batch32 end-to-end (with tokenisation),361.865
+"CPU single comment (batch 1) forward only, 50 comments",182.618
