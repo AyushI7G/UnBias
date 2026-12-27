@@ -1,0 +1,10 @@
+Model,Language,n,Accuracy,Precision,Recall,Macro_F1
+FastText + Bi-LSTM (attn),en,290,0.703,0.399,0.403,0.401
+FastText + Bi-LSTM (attn),hi,2,0.5,0.25,0.5,0.333
+FastText + Bi-LSTM (attn),hinglish,7,0.571,0.286,0.5,0.364
+TF-IDF + LR,en,290,0.666,0.408,0.422,0.407
+TF-IDF + LR,hi,2,0.5,0.25,0.5,0.333
+TF-IDF + LR,hinglish,7,0.286,0.167,0.167,0.167
+TF-IDF + SVM,en,290,0.745,0.397,0.373,0.372
+TF-IDF + SVM,hi,2,0.5,0.25,0.5,0.333
+TF-IDF + SVM,hinglish,7,0.571,0.286,0.5,0.364

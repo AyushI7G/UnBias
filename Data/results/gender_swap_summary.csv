@@ -1,0 +1,4 @@
+model,female_acc,male_acc,flip_rate,mean_abs_prob_gap
+tfidf_lr,0.7,0.7,0.2,0.143
+tfidf_svm,0.4,0.3,0.1,0.094
+bilstm,0.6,0.6,0.0,0.048

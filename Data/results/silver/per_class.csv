@@ -1,0 +1,10 @@
+Model,Class,Precision,Recall,F1,Support
+FastText + Bi-LSTM (attn),0 Non-stereotypical,0.809,0.84,0.824,680
+FastText + Bi-LSTM (attn),1 Stereotype,0.492,0.406,0.444,217
+FastText + Bi-LSTM (attn),2 Explicit discrimination,0.067,0.091,0.077,33
+TF-IDF + LR,0 Non-stereotypical,0.863,0.75,0.803,680
+TF-IDF + LR,1 Stereotype,0.46,0.608,0.524,217
+TF-IDF + LR,2 Explicit discrimination,0.115,0.182,0.141,33
+TF-IDF + SVM,0 Non-stereotypical,0.774,0.937,0.848,680
+TF-IDF + SVM,1 Stereotype,0.548,0.263,0.355,217
+TF-IDF + SVM,2 Explicit discrimination,0.0,0.0,0.0,33

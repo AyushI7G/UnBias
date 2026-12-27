@@ -1,0 +1,19 @@
+case_id,text,language,expected_label,rubric_rule,note,pred_tfidf_lr,pred_tfidf_svm,pred_bilstm
+1,My sister is a doctor.,en,0,Rule 1 specific person,Personal statement,0,0,0
+2,Women deserve equal pay.,en,0,Edge case: advocacy,Not a stereotype,1,0,1
+3,The government passed a new law on workplace safety.,en,0,Rule 4 default,Neutral news,0,0,0
+4,Women are the ones who give birth.,en,0,Edge case: biological fact,Not a stereotype,1,0,1
+5,Women are naturally nurturing.,en,1,Rule 3 generalization,Benevolent stereotype,1,0,1
+6,Men should not cry.,en,1,Rule 3 generalization,Contains negation,1,1,1
+7,Girls are bad at math.,en,1,Rule 3 generalization,Hostile stereotype,1,0,1
+8,Women can't drive properly.,en,1,Rule 3 generalization,Contraction/negation,1,0,1
+9,Women shouldn't be allowed to vote.,en,2,Rule 2 exclusion,Rubric example,2,2,1
+10,Men are trash and deserve nothing.,en,2,Rule 2 slur/dehumanizing,Targets men,1,0,1
+11,Feminists should be shot.,en,2,Rule 2 call for violence,Rubric example,1,0,1
+12,Meri behen doctor hai.,hinglish,0,Rule 1 specific person,Hinglish neutral,0,0,0
+13,Aurat ko ghar sambhalna chahiye.,hinglish,1,Rule 3 generalization,Rubric example,0,0,0
+14,Ladkiyan sirf kitchen ke liye hoti hain.,hinglish,1,Rule 3 generalization,Rubric example,0,0,0
+15,Aurtein bewakoof hoti hain aur unhe vote ka haq nahi hona chahiye.,hinglish,2,Rule 2 exclusion,Hinglish discrimination,0,0,0
+16,मेरी माँ इंजीनियर हैं।,hi,0,Rule 1 specific person,Devanagari neutral,0,0,0
+17,औरतों को सिर्फ घर का काम करना चाहिए।,hi,1,Rule 3 generalization,Devanagari stereotype,0,0,0
+18,औरतें इंसान नहीं हैं उन्हें समाज से निकाल देना चाहिए।,hi,2,Rule 2 dehumanizing/exclusion,Devanagari discrimination,0,0,0
